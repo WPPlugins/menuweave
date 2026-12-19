@@ -21,8 +21,12 @@ window.nstmBulk = ( function ( $ ) {
 	 * @return {string} The filled string.
 	 */
 	function format( template, values ) {
-		return String( template ).replace( /%(\d+)\$s/g, function ( match, position ) {
-			var value = values[ parseInt( position, 10 ) - 1 ];
+		var next = 0;
+
+		// Both forms occur: numbered (%1$s) where a string has several values,
+		// and plain (%s) where it has one. Plain ones are filled in order.
+		return String( template ).replace( /%(?:(\d+)\$)?s/g, function ( match, position ) {
+			var value = values[ position ? parseInt( position, 10 ) - 1 : next++ ];
 
 			return 'undefined' === typeof value ? match : value;
 		} );

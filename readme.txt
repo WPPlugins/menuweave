@@ -4,7 +4,7 @@ Tags: menu, nav menu, navigation, submenu, duplicate menu
 Requires at least: 5.4
 Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 2.3.0
+Stable tag: 2.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -204,10 +204,10 @@ Yes. All text is translatable under the `menuweave` text domain. Translations ar
 
 == Screenshots ==
 
-1. The "Load sub-items from menu" dropdown on a menu item in Appearance &rarr; Menus.
-2. A menu item using the `nested-menu-` CSS class fallback.
-3. The resulting nested drop-down on the front end.
-4. The debug panel listing menus, IDs and slugs.
+1. The "Load sub-items from menu" setting on a menu item in Appearance &rarr; Menus.
+2. The result on the front end: the Products menu appears as the drop-down of the Products item.
+3. Appearance &rarr; Duplicate Menu: copy a whole menu, or choose items to copy or delete.
+4. Before anything is deleted, MenuWeave lists exactly what will be removed.
 
 == Developers ==
 
@@ -247,6 +247,10 @@ Every injected item also carries an `nstm_host` property holding the ID of the m
 Duplication copies for half of whatever execution limit your host reports, up to fifteen seconds, then hands back to the browser to continue. The cap is there because PHP's limit is not the only one a request has to survive: a web server or load balancer in front of it usually cuts requests off sooner, and a request cut off mid-copy loses the record of what it had done. Raise it with this filter on a host that allows long requests, or lower it if requests are still being cut off. Nothing is counted in items, so the pace follows the server rather than a number set in advance.
 
 == Changelog ==
+
+= 2.3.1 =
+* Fixed messages on the Duplicate Menu screen that showed a literal "%s" instead of a number or name: the selected count, the delete confirmation, and the finished notices.
+* Tested up to WordPress 7.2.
 
 = 2.3.0 =
 * Bulk selection has been taken off Appearance &rarr; Menus. The menu editor is left exactly as WordPress draws it, and items are removed there one at a time as before. Choosing items in bulk, to copy or to delete, is on Appearance &rarr; Duplicate Menu, which is where it works without touching a screen that other plugins also build on.
@@ -329,6 +333,9 @@ Duplication copies for half of whatever execution limit your host reports, up to
 * Initial release.
 
 == Upgrade Notice ==
+
+= 2.3.1 =
+Fixes "%s" showing in place of numbers and names on the Duplicate Menu screen, including the delete confirmation.
 
 = 2.3.0 =
 Removes bulk selection from the menu editor; it remains on the Duplicate Menu screen. Also a performance release. Large menus are much faster to edit, copy and delete, and the plugin no longer loads its admin code on front end requests. No behaviour changes.

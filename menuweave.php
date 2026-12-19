@@ -3,7 +3,7 @@
  * Plugin Name:       MenuWeave – Nested Menus & Menu Duplicator
  * Plugin URI:        https://wordpress.org/plugins/menuweave/
  * Description:       Attach any other WordPress menu as the sub-menu of a menu item, duplicate a whole menu in one click, and copy or delete menu items in bulk. Classic menus only; the block theme Navigation block is not supported.
- * Version:           2.3.0
+ * Version:           2.3.1
  * Requires at least: 5.4
  * Requires PHP:      7.0
  * Author:            Md. Rakib Ullah
@@ -68,7 +68,7 @@ if ( defined( 'NSTM_VERSION' ) ) {
 	return;
 }
 
-define( 'NSTM_VERSION', '2.3.0' );
+define( 'NSTM_VERSION', '2.3.1' );
 define( 'NSTM_PLUGIN_FILE', __FILE__ );
 define( 'NSTM_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 
