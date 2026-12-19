@@ -1,0 +1,159 @@
+/**
+ * Styles for the Duplicate Menu screen.
+ *
+ * @package MenuWeave
+ */
+
+.nstm-duplicate [hidden] {
+	display: none;
+}
+
+.nstm-duplicate-table {
+	margin-top: 1em;
+	max-width: 60em;
+}
+
+.nstm-duplicate-table .nstm-col-count,
+.nstm-duplicate-table .nstm-col-action {
+	width: 8em;
+	text-align: right;
+}
+
+.nstm-duplicate .nstm-form {
+	padding: 0.5em 0;
+}
+
+.nstm-duplicate .nstm-form label {
+	display: block;
+	margin-bottom: 0.4em;
+	font-weight: 600;
+}
+
+.nstm-duplicate .nstm-name {
+	margin-right: 0.5em;
+}
+
+.nstm-duplicate .nstm-cancel {
+	margin-left: 0.5em;
+}
+
+.nstm-duplicate .nstm-status {
+	margin: 0.8em 0 0;
+}
+
+.nstm-duplicate .nstm-status.nstm-error {
+	color: #d63638;
+}
+
+.nstm-duplicate .nstm-edit-link {
+	margin-left: 0.5em;
+}
+
+.nstm-duplicate .nstm-progress {
+	margin-top: 0.5em;
+	max-width: 26em;
+	height: 8px;
+	background: #dcdcde;
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+.nstm-duplicate .nstm-progress-bar {
+	width: 0;
+	height: 100%;
+	background: #2271b1;
+	transition: width 120ms linear;
+}
+
+/* The item picker on the Duplicate Menu screen. */
+
+.nstm-duplicate .nstm-scope {
+	margin: 0 0 0.8em;
+}
+
+.nstm-duplicate .nstm-scope label {
+	display: inline-block;
+	margin: 0 1.2em 0 0;
+	font-weight: 400;
+}
+
+.nstm-duplicate .nstm-picker {
+	margin: 0 0 1em;
+	max-width: 40em;
+}
+
+.nstm-duplicate .nstm-picker-tools {
+	margin: 0 0 0.4em;
+}
+
+.nstm-duplicate .nstm-picker-tools .button-link {
+	margin-right: 0.8em;
+}
+
+.nstm-duplicate .nstm-count {
+	color: #646970;
+}
+
+.nstm-duplicate .nstm-picker-list {
+	max-height: 22em;
+	overflow-y: auto;
+	padding: 0.5em 0.75em;
+	border: 1px solid #c3c4c7;
+	background: #fff;
+}
+
+.nstm-duplicate .nstm-item-label {
+	display: block;
+	margin: 0;
+	padding: 0.15em 0;
+	font-weight: 400;
+	cursor: pointer;
+}
+
+.nstm-duplicate .nstm-item-label input {
+	margin-right: 0.5em;
+}
+
+.nstm-duplicate .nstm-delete:not( :disabled ) {
+	color: #b32d2e;
+	border-color: #b32d2e;
+}
+
+/* What a deletion resolved to, shown before any of it happens. */
+
+.nstm-duplicate .nstm-confirm {
+	margin: 0.6em 0 0;
+	padding: 0.8em 1em;
+	border: 1px solid #d63638;
+	border-left-width: 4px;
+	background: #fcf0f1;
+}
+
+.nstm-duplicate .nstm-confirm-head {
+	margin: 0 0 0.5em;
+	font-weight: 600;
+}
+
+.nstm-duplicate .nstm-confirm-list {
+	margin: 0 0 0.5em;
+	padding: 0.4em 0.75em;
+	max-height: 16em;
+	overflow-y: auto;
+	list-style: disc inside;
+	background: #fff;
+	border: 1px solid #dcdcde;
+}
+
+.nstm-duplicate .nstm-confirm-list li {
+	margin: 0;
+	padding: 0.1em 0;
+}
+
+.nstm-duplicate .nstm-confirm-more {
+	margin: 0 0 0.5em;
+	color: #646970;
+}
+
+.nstm-duplicate .nstm-confirm .nstm-confirm-no {
+	margin-left: 0.8em;
+}
